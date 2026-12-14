@@ -1,0 +1,53 @@
+## Hi, I'm Paweł 👋
+
+**QA Engineer: test automation & manual testing.** I build my own products with AI-assisted development, and I test them like a QA would.
+
+At work I make sure software does what it should: I design and automate tests for web apps and APIs and test manually
+where a human eye matters. After hours I turn ideas into complete products with [Claude Code](https://claude.com/claude-code).
+I own the product decisions, the review and the quality, and every feature comes with automated tests.
+
+### 🧪 Testing
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
+![Cypress](https://img.shields.io/badge/Cypress-17202C?style=flat-square&logo=cypress&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![NUnit](https://img.shields.io/badge/NUnit-22863A?style=flat-square)
+![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=flat-square)
+
+- UI test automation (Playwright, Selenium, Cypress)
+- API testing (Postman, REST)
+- Test frameworks in C# / .NET (NUnit, xUnit)
+- Manual and exploratory testing, test cases, requirements coverage
+
+### 🛠️ Building
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud_Run-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+
+### 🚀 Projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**Trip Organizer**](https://github.com/PawelOsinskii/trip-organizer) | Mobile-first app for people who organize trips for others: budget and profit, participants' payments, flights, hotels, a day plan with a map and a personal page for every traveller. Works offline. 400+ automated tests. | .NET 10, React, PostgreSQL, PWA, Cloud Run |
+
+<p>
+  <a href="https://github.com/PawelOsinskii/trip-organizer">
+    <img src="https://raw.githubusercontent.com/PawelOsinskii/trip-organizer/main/docs/screenshots/trips.png" width="19%" alt="Trip Organizer: trip list" />
+    <img src="https://raw.githubusercontent.com/PawelOsinskii/trip-organizer/main/docs/screenshots/summary.png" width="19%" alt="Trip Organizer: budget" />
+    <img src="https://raw.githubusercontent.com/PawelOsinskii/trip-organizer/main/docs/screenshots/map.png" width="19%" alt="Trip Organizer: map" />
+    <img src="https://raw.githubusercontent.com/PawelOsinskii/trip-organizer/main/docs/screenshots/panel.png" width="19%" alt="Trip Organizer: traveller panel" />
+  </a>
+</p>
+
+### 🎯 How I work
+- **Tests are part of the feature**, not an afterthought: business rules get unit tests, endpoints get integration tests.
+- **AI writes code, I own the quality:** I plan in small steps, review every change, run the tests and check the app in the browser before shipping.
+- **Real problems first:** I build tools I or people around me actually use.
+
+---
+<sub>🇵🇱 Tester automatyzujący i manualny. Po godzinach tworzę kompletne aplikacje z pomocą AI, a każda funkcja ma swoje testy.</sub>
