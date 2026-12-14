@@ -34,6 +34,7 @@ I own the product decisions, the review and the quality, and every feature comes
 | Project | What it is | Stack |
 |---|---|---|
 | [**Trip Organizer**](https://github.com/PawelOsinskii/trip-organizer) | Mobile-first app for people who organize trips for others: budget and profit, participants' payments, flights, hotels, a day plan with a map and a personal page for every traveller. Works offline. 400+ automated tests. | .NET 10, React, PostgreSQL, PWA, Cloud Run |
+| [**Budget Insights**](https://github.com/PawelOsinskii/budget-insights) | Local-first personal budget: import PDF/CSV statements from any bank, monthly charts by category, detected subscriptions and numbers-backed tips on where to save. Tested end to end with generated PDF statements and Playwright in CI. | .NET 10, React, SQLite, Playwright, GitHub Actions |
 
 <p>
   <a href="https://github.com/PawelOsinskii/trip-organizer">
