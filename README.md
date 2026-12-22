@@ -33,9 +33,18 @@ I own the product decisions, the review and the quality, and every feature comes
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**Stadiary**](https://github.com/PawelOsinskii/stadiary) *(in development, private code)* | Mobile app for fans who travel to matches: matches and venues nearby in ten sports, check-ins confirmed by location, a passport of every ground, friends and shareable cards. 420+ automated tests. | React Native, Expo, .NET 10, PostgreSQL |
+| [**Fly to Match**](https://github.com/PawelOsinskii/flight-radar-pl) ([live](https://flytomatch.com)) | How to get to a football match cheaply: direct flights and connections around the kick-off, a night at the hotel, price ratings, price watching. English and Polish. | .NET 10, React, PostgreSQL, Cloud Run, Playwright |
 | [**Trip Organizer**](https://github.com/PawelOsinskii/trip-organizer) | Mobile-first app for people who organize trips for others: budget and profit, participants' payments, flights, hotels, a day plan with a map and a personal page for every traveller. Works offline. 400+ automated tests. | .NET 10, React, PostgreSQL, PWA, Cloud Run |
 | [**Budget Insights**](https://github.com/PawelOsinskii/budget-insights) | Local-first personal budget: import PDF/CSV statements from any bank, monthly charts by category, detected subscriptions and numbers-backed tips on where to save. Tested end to end with generated PDF statements and Playwright in CI. | .NET 10, React, SQLite, Playwright, GitHub Actions |
 
+<p>
+  <a href="https://github.com/PawelOsinskii/stadiary">
+    <img src="https://raw.githubusercontent.com/PawelOsinskii/stadiary/main/images/match.png" width="19%" alt="Stadiary: card after a check-in" />
+    <img src="https://raw.githubusercontent.com/PawelOsinskii/stadiary/main/images/badge.png" width="19%" alt="Stadiary: badge" />
+    <img src="https://raw.githubusercontent.com/PawelOsinskii/stadiary/main/images/year.png" width="19%" alt="Stadiary: the fan's year" />
+  </a>
+</p>
 <p>
   <a href="https://github.com/PawelOsinskii/trip-organizer">
     <img src="https://raw.githubusercontent.com/PawelOsinskii/trip-organizer/main/docs/screenshots/trips.png" width="19%" alt="Trip Organizer: trip list" />
